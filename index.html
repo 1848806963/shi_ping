@@ -26,7 +26,6 @@
       border-radius: 8px;
       background: #000;
       display: block;
-      max-height: 80vh;
     }
   </style>
 </head>
@@ -34,18 +33,15 @@
   <h1>🎬 视频索引 (shi_ping)</h1>
 
   <div class="card">
-    <div class="name">yanhua_1080p_30mb.mp4</div>
-    <video controls preload="none" playsinline
-      poster="https://1848806963.github.io/tu_pian/11.png">
-      <source src="yanhua_1080p_30mb.mp4" type="video/mp4">
-    </video>
+    <div class="name">yanhua_1080p_h264_30mb.mp4（主视频，预加载）</div>
+    <video controls preload="auto" playsinline
+      src="yanhua_1080p_h264_30mb.mp4"></video>
   </div>
 
   <div class="card">
-    <div class="name">jiaoshi.mp4</div>
-    <video controls preload="none" playsinline>
-      <source src="jiaoshi.mp4" type="video/mp4">
-    </video>
+    <div class="name">jiaoshi.mp4（点播再加载）</div>
+    <video controls preload="metadata" playsinline
+      src="jiaoshi.mp4"></video>
   </div>
 </body>
 </html>

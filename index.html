@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>视频索引 - shi_ping</title>
+  <title>视频测试 - shi_ping</title>
   <style>
     body {
       font-family: sans-serif;
@@ -20,7 +20,12 @@
       border-radius: 10px;
       margin-bottom: 24px;
     }
-    .name { color: #aaa; font-size: 14px; margin-bottom: 8px; word-break: break-all; }
+    .name {
+      color: #aaa;
+      font-size: 14px;
+      margin-bottom: 8px;
+      word-break: break-all;
+    }
     video {
       width: 100%;
       border-radius: 8px;
@@ -31,11 +36,11 @@
   </style>
 </head>
 <body>
-  <h1>🎬 视频索引 (shi_ping)</h1>
+  <h1>🎬 视频测试 (shi_ping)</h1>
 
   <div class="card">
     <div class="name">yanhua_1080p_30mb.mp4</div>
-    <video controls preload="none" playsinline
+    <video controls preload="metadata" playsinline
       poster="https://1848806963.github.io/tu_pian/11.png">
       <source src="yanhua_1080p_30mb.mp4" type="video/mp4">
     </video>
@@ -43,7 +48,7 @@
 
   <div class="card">
     <div class="name">jiaoshi.mp4</div>
-    <video controls preload="none" playsinline>
+    <video controls preload="metadata" playsinline>
       <source src="jiaoshi.mp4" type="video/mp4">
     </video>
   </div>
